@@ -1,0 +1,44 @@
+---
+const testimonials = [
+  {
+    text: "Geta Roofing Pro made the entire insurance claim process effortless. They handled everything from the inspection to working with our adjuster. Our new roof looks amazing!",
+    name: "Sarah M.",
+    location: "Homeowner",
+    initials: "SM"
+  },
+  {
+    text: "After a bad hailstorm, I didn't know where to start. Their team came out the same day, documented all the damage, and guided me through every step of the claim. Highly recommend!",
+    name: "James R.",
+    location: "Homeowner",
+    initials: "JR"
+  },
+  {
+    text: "Professional, responsive, and honest. They found storm damage I didn't even know about and helped me get it fully covered by insurance. The repair work was flawless.",
+    name: "Maria L.",
+    location: "Homeowner",
+    initials: "ML"
+  }
+];
+---
+
+<section id="testimonials" class="section" style="background: var(--light);">
+  <div class="container">
+    <h2 class="section-title">What Our Clients Say</h2>
+    <p class="section-subtitle">Our reputation is built on trust. We've helped countless homeowners navigate the insurance claims process with ease.</p>
+    <div class="testimonials-grid">
+      {testimonials.map((t) => (
+        <div class="testimonial-card">
+          <div class="testimonial-stars">★★★★★</div>
+          <blockquote>"{t.text}"</blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">{t.initials}</div>
+            <div>
+              <strong>{t.name}</strong>
+              <span>{t.location}</span>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+---
+---
+
+<header class="header">
+  <div class="header-inner">
+    <a href="/" class="logo">Geta <span>Roofing</span> Pro</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#about">Why Us</a>
+      <a href="#insurance">Insurance Claims</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact" class="nav-cta">Get Free Estimate</a>
+    </nav>
+    <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<script>
+  const toggle = document.getElementById('mobileToggle');
+  const nav = document.getElementById('navLinks');
+  toggle?.addEventListener('click', () => {
+    nav?.classList.toggle('active');
+  });
+</script>

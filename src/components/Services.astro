@@ -1,0 +1,50 @@
+---
+const services = [
+  {
+    icon: "⛈",
+    title: "Storm Damage Restoration",
+    description: "Weather can be unpredictable. We specialize in restoring roofs after storm damage, working closely with your insurance to cover the costs and get your home back to normal fast."
+  },
+  {
+    icon: "💧",
+    title: "Leak Repair",
+    description: "Don't let a minor leak become a major problem. We quickly locate and repair leaks, ensuring minimal disruption and working directly with your insurance to cover the costs."
+  },
+  {
+    icon: "🔍",
+    title: "Hail Damage Inspections",
+    description: "Our thorough inspections identify hail damage issues and provide the necessary documentation to support your insurance claims for roof repairs or replacement."
+  },
+  {
+    icon: "🏠",
+    title: "Residential Roofing",
+    description: "Expert residential roofing services tailored to protect your home — from new installations to repairs, ensuring your roof is strong, durable, and aesthetically pleasing."
+  },
+  {
+    icon: "📋",
+    title: "Insurance Claims Assistance",
+    description: "Navigating the insurance claim process can be challenging. We simplify it by handling all the details, ensuring you get the coverage you deserve."
+  },
+  {
+    icon: "🔧",
+    title: "Roof Replacement",
+    description: "From minor repairs to complete roof replacements, our team is ready to help — including managing your insurance claims from start to finish."
+  }
+];
+---
+
+<section id="services" class="section" style="background: var(--light);">
+  <div class="container">
+    <h2 class="section-title">Our Roofing Services</h2>
+    <p class="section-subtitle">We manage everything from roof inspections to insurance claims, ensuring your home gets the best protection.</p>
+    <div class="services-grid">
+      {services.map((service) => (
+        <div class="service-card">
+          <div class="service-icon">{service.icon}</div>
+          <h3>{service.title}</h3>
+          <p>{service.description}</p>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>
