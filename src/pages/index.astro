@@ -15,6 +15,7 @@ const description = 'Best Roofing Pros LLC provides expert roof replacement, sto
       width="1200"
       height="600"
       loading="eager"
+      decoding="async"
       fetchpriority="high"
     />
     <div class="hero-overlay">
@@ -200,6 +201,12 @@ const description = 'Best Roofing Pros LLC provides expert roof replacement, sto
   .service-card h3 { margin-bottom: 0.5rem; }
   .service-card p { color: var(--gray-600); margin-bottom: 1rem; font-size: 0.95rem; }
   .service-card a { color: var(--red); font-weight: 600; font-size: 0.9rem; }
+
+  /* Below-fold content-visibility optimization */
+  .section, .section-alt, .cta-section {
+    content-visibility: auto;
+    contain-intrinsic-size: 0 500px;
+  }
 
   /* Features */
   .features-grid {
