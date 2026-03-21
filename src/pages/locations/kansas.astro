@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Kansas Roofing Services | Hail Damage Repair & Roof Replacement | Best Roofing Pros';
+const description = 'Best Roofing Pros provides expert hail damage repair, roof replacement, and insurance claim assistance in Wichita, Overland Park, Topeka, and across Kansas.';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Best Roofing Pros LLC — Kansas",
+  "telephone": "+1-612-400-9871",
+  "url": "https://getaroofingpro.com/locations/kansas",
+  "areaServed": { "@type": "State", "name": "Kansas" },
+  "address": { "@type": "PostalAddress", "addressRegion": "KS", "addressCountry": "US" }
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Services in Kansas</h1>
+      <p>The hail capital of the Midwest — and we're built for it.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container location-content">
+      <h2>Kansas Hail Damage &amp; Roofing Experts</h2>
+      <p>Kansas consistently ranks as one of the top states in America for hail damage claims, and for good reason. The state's position in the heart of Tornado Alley means severe thunderstorms are a spring and summer staple. Hailstones the size of golf balls — and larger — are not uncommon, and they can destroy a roof in minutes.</p>
+
+      <p>Best Roofing Pros LLC has built a strong presence in Kansas specifically because homeowners here need roofers who understand hail damage at an expert level. We know what adjusters look for, we know which shingle products perform best in Kansas conditions, and we know how to get your claim handled right the first time.</p>
+
+      <h2>Cities We Serve in Kansas</h2>
+      <ul>
+        <li><strong>Wichita</strong> — Kansas' largest city and one of the nation's most hail-prone metros. Serving Wichita, Derby, Andover, Haysville, and all of Sedgwick County.</li>
+        <li><strong>Overland Park &amp; Johnson County</strong> — The Kansas side of the KC metro. Serving Overland Park, Olathe, Lenexa, Shawnee, Gardner, and Spring Hill.</li>
+        <li><strong>Topeka</strong> — The state capital and Shawnee County. Also serving Manhattan, Junction City, and the Flint Hills region.</li>
+        <li><strong>Lawrence</strong> — Douglas County and surrounding communities, including Eudora, Baldwin City, and Tonganoxie.</li>
+        <li><strong>Salina &amp; Central Kansas</strong> — Serving the I-70 corridor through central Kansas, including Salina, Abilene, and McPherson.</li>
+      </ul>
+
+      <h2>Kansas-Specific Roofing Challenges</h2>
+      <h3>Extreme Hail Events</h3>
+      <p>Kansas sees hail that other states only hear about. Stones measuring 2 inches and larger are documented every year, and they don't just damage shingles — they can crack skylights, dent metal flashing, and destroy gutters. We strongly recommend Class 4 impact-resistant shingles for Kansas homes. Many insurance carriers in Kansas offer premium discounts for these products, and we ensure your replacement includes this upgrade when covered by your claim.</p>
+
+      <h3>Tornado-Force Winds</h3>
+      <p>Kansas averages 80+ tornadoes per year, and even storms that don't produce tornadoes often generate straight-line winds exceeding 60 mph. Our installation methods include enhanced nailing patterns and starter strip adhesion to maximize wind resistance, meeting or exceeding current Kansas building codes.</p>
+
+      <h3>Rapid Temperature Swings</h3>
+      <p>Kansas can experience 40+ degree temperature swings in a single day during spring and fall. This thermal cycling stresses roofing materials through expansion and contraction. We select materials with proven performance in temperature-variable climates and ensure proper underlayment and ventilation to reduce thermal stress.</p>
+
+      <div class="location-cta">
+        <h2>Get Your Free Roof Inspection in Kansas</h2>
+        <p>Kansas hail doesn't wait — and neither should you. Schedule your free inspection today.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+        <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</BaseLayout>
+
+<style>
+  .page-header { background: var(--navy); color: var(--white); padding: 3rem 1.5rem; text-align: center; }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .location-content { max-width: 800px; margin: 0 auto; }
+  .location-content h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .location-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .location-content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .location-content ul { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .location-content li { list-style: disc; margin-bottom: 0.75rem; font-size: 1.05rem; line-height: 1.6; }
+  .location-cta { background: var(--navy); color: var(--white); padding: 2.5rem; border-radius: var(--radius); text-align: center; margin-top: 3rem; }
+  .location-cta h2 { color: var(--white); margin-top: 0; }
+  .location-cta p { color: var(--gray-200); }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

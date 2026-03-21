@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Contact Best Roofing Pros | Free Roof Inspection | (612) 400-9871';
+const description = 'Contact Best Roofing Pros LLC for a free roof inspection, storm damage repair, or roofing questions. Call (612) 400-9871 or book online. Serving MN, IL, MO, KS, WI, IA & NE.';
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Contact Us</h1>
+      <p>Get in touch for a free roof inspection or to discuss your roofing project.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container contact-grid">
+      <div class="contact-info">
+        <h2>Get In Touch</h2>
+
+        <div class="contact-item">
+          <h3>Phone</h3>
+          <p><a href="tel:+16124009871">(612) 400-9871</a></p>
+          <p class="contact-note">Available Mon–Sat, 7 AM – 7 PM</p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Email</h3>
+          <p><a href="mailto:info@getaroofingpro.com">info@getaroofingpro.com</a></p>
+          <p class="contact-note">We respond within 24 hours</p>
+        </div>
+
+        <div class="contact-item">
+          <h3>Service Area</h3>
+          <p>We serve homeowners across seven Midwest states:</p>
+          <ul>
+            <li>Minnesota (HQ)</li>
+            <li>Illinois</li>
+            <li>Missouri</li>
+            <li>Kansas</li>
+            <li>Wisconsin</li>
+            <li>Iowa</li>
+            <li>Nebraska</li>
+          </ul>
+        </div>
+
+        <div class="contact-item">
+          <h3>Business Hours</h3>
+          <p>Monday – Saturday: 7:00 AM – 7:00 PM</p>
+          <p>Sunday: Emergency calls only</p>
+          <p class="contact-note">Emergency storm response available 24/7</p>
+        </div>
+      </div>
+
+      <div class="contact-booking">
+        <h2>Book Your Free Roof Inspection</h2>
+        <p>Use the link below to schedule a free, no-obligation roof inspection at a time that works for you. Our team will come out, assess your roof, and provide a detailed report — all at no cost.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg calendly-btn">Schedule on Calendly</a>
+        <div class="booking-benefits">
+          <h3>What to Expect</h3>
+          <ul>
+            <li>A trained inspector will arrive at your scheduled time</li>
+            <li>Full exterior roof inspection (30–45 minutes)</li>
+            <li>Photo documentation of any damage found</li>
+            <li>Written assessment and recommendation</li>
+            <li>Insurance claim guidance if damage is found</li>
+            <li>No pressure, no obligation — ever</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+  }
+  @media (max-width: 768px) {
+    .contact-grid { grid-template-columns: 1fr; }
+  }
+  .contact-info h2, .contact-booking h2 { margin-bottom: 1.5rem; }
+  .contact-item { margin-bottom: 1.5rem; }
+  .contact-item h3 { font-size: 1.1rem; margin-bottom: 0.25rem; color: var(--red); }
+  .contact-item p { font-size: 1.05rem; }
+  .contact-item a { color: var(--navy); font-weight: 600; font-size: 1.1rem; }
+  .contact-item a:hover { color: var(--red); }
+  .contact-note { color: var(--gray-600); font-size: 0.9rem; margin-top: 0.25rem; }
+  .contact-item ul { padding-left: 1.25rem; margin-top: 0.5rem; }
+  .contact-item li { list-style: disc; margin-bottom: 0.25rem; }
+  .contact-booking { background: var(--gray-50); padding: 2rem; border-radius: var(--radius); }
+  .contact-booking p { margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.6; }
+  .calendly-btn { display: block; text-align: center; margin-bottom: 2rem; }
+  .booking-benefits h3 { margin-bottom: 0.75rem; }
+  .booking-benefits ul { padding-left: 1.25rem; }
+  .booking-benefits li { list-style: disc; margin-bottom: 0.5rem; font-size: 0.95rem; line-height: 1.5; }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

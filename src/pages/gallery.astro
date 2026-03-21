@@ -1,0 +1,143 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Project Gallery | Roof Replacements & Storm Damage Repairs | Best Roofing Pros';
+const description = 'View completed roofing projects by Best Roofing Pros LLC. See before-and-after photos of roof replacements, storm damage repairs, and gutter installations across the Midwest.';
+
+const projects = [
+  {
+    title: "Complete Roof Replacement — Minneapolis, MN",
+    description: "Full tear-off and replacement with GAF Timberline HDZ architectural shingles after severe hail damage. Insurance claim fully covered. Project completed in 2 days.",
+    category: "Roof Replacement"
+  },
+  {
+    title: "Storm Damage Repair — Wichita, KS",
+    description: "Emergency response after an EF-1 tornado damaged a residential neighborhood. Replaced 30 squares of roofing, repaired fascia and soffit damage, and installed new ridge vents.",
+    category: "Storm Damage"
+  },
+  {
+    title: "Insurance Claim Recovery — St. Louis, MO",
+    description: "Homeowner initially denied by insurance. We supplemented the claim with detailed damage documentation, got it approved, and completed a full roof replacement at minimal out-of-pocket cost.",
+    category: "Insurance Claim"
+  },
+  {
+    title: "Metal Roof Installation — Madison, WI",
+    description: "Standing seam metal roof installation on a lakefront property. Chosen for its 50-year lifespan and Class 4 hail resistance. Custom color-matched to the home exterior.",
+    category: "Metal Roofing"
+  },
+  {
+    title: "Hail Damage Restoration — Des Moines, IA",
+    description: "Entire neighborhood hit by golf ball-sized hail. We handled roof replacements for 12 homes on the same block, coordinating with multiple insurance adjusters simultaneously.",
+    category: "Storm Damage"
+  },
+  {
+    title: "Gutter System Upgrade — Omaha, NE",
+    description: "Installed 6-inch seamless aluminum gutters with leaf guard protection after existing gutters failed during heavy rainfall. Includes new downspout routing to prevent foundation issues.",
+    category: "Gutters"
+  },
+  {
+    title: "Emergency Tarping — Rockford, IL",
+    description: "24-hour emergency response after a severe thunderstorm ripped shingles off a two-story home. Installed emergency tarping within 4 hours and completed permanent repairs within the week.",
+    category: "Emergency Repair"
+  },
+  {
+    title: "Full Roof & Gutter Package — Overland Park, KS",
+    description: "Complete roof replacement with Owens Corning Duration shingles plus full seamless gutter system. Insurance covered both. Homeowner upgraded to designer colors at minimal additional cost.",
+    category: "Roof Replacement"
+  },
+  {
+    title: "Flat Roof Repair — Springfield, MO",
+    description: "TPO membrane repair on a residential addition with persistent leaking issues. Identified and fixed improper flashing at the wall-to-roof transition. Leak-free since completion.",
+    category: "Flat Roof"
+  }
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Project Gallery</h1>
+      <p>Real projects. Real results. See our work across the Midwest.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="gallery-intro text-center">Every project represents a homeowner we helped protect their investment. Browse our completed work across all seven service states.</p>
+      <div class="gallery-grid">
+        {projects.map((project) => (
+          <div class="gallery-card">
+            <div class="gallery-placeholder" aria-label={`Photo of ${project.title}`}>
+              <span class="placeholder-icon">&#128247;</span>
+              <span class="placeholder-text">Project Photo</span>
+            </div>
+            <div class="gallery-info">
+              <span class="gallery-tag">{project.category}</span>
+              <h3>{project.title}</h3>
+              <p>{project.description}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div class="text-center gallery-cta">
+        <p>Want to see your home transformed? Every great project starts with a free inspection.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Schedule Free Inspection</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .gallery-intro { color: var(--gray-600); font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 700px; margin-left: auto; margin-right: auto; }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+  }
+  .gallery-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .gallery-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
+  .gallery-placeholder {
+    background: linear-gradient(135deg, var(--gray-100) 0%, var(--gray-200) 100%);
+    height: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: var(--gray-600);
+  }
+  .placeholder-icon { font-size: 2.5rem; }
+  .placeholder-text { font-size: 0.85rem; font-weight: 500; }
+  .gallery-info { padding: 1.5rem; }
+  .gallery-tag {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.5rem;
+  }
+  .gallery-info h3 { font-size: 1.1rem; margin-bottom: 0.5rem; }
+  .gallery-info p { color: var(--gray-600); font-size: 0.95rem; line-height: 1.5; }
+  .gallery-cta { margin-top: 3rem; }
+  .gallery-cta p { color: var(--gray-600); margin-bottom: 1rem; font-size: 1.05rem; }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Illinois Roofing Services | Storm Damage Repair & Roof Replacement | Best Roofing Pros';
+const description = 'Best Roofing Pros serves Illinois homeowners with expert storm damage repair, roof replacement, and insurance claim assistance in Chicago suburbs, Springfield, Peoria, and beyond.';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Best Roofing Pros LLC — Illinois",
+  "telephone": "+1-612-400-9871",
+  "url": "https://getaroofingpro.com/locations/illinois",
+  "areaServed": { "@type": "State", "name": "Illinois" },
+  "address": { "@type": "PostalAddress", "addressRegion": "IL", "addressCountry": "US" }
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Services in Illinois</h1>
+      <p>Chicagoland and statewide — expert storm damage roofing when you need it most.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container location-content">
+      <h2>Storm Damage Roofing Experts in Illinois</h2>
+      <p>Illinois sits at the crossroads of multiple weather systems, making it one of the most storm-active states in the Midwest. From the collar counties around Chicago to the agricultural communities downstate, severe thunderstorms, tornadoes, and hail events are a yearly reality for Illinois homeowners.</p>
+
+      <p>Best Roofing Pros LLC maintains dedicated crews throughout Illinois ready to respond within 24 hours of a major storm event. We specialize in the complete storm recovery cycle: emergency tarping, damage documentation, insurance claim management, and permanent roof repair or replacement.</p>
+
+      <h2>Cities We Serve in Illinois</h2>
+      <ul>
+        <li><strong>Chicago Suburbs</strong> — Naperville, Aurora, Joliet, Schaumburg, Bolingbrook, Plainfield, Elgin, and throughout the collar counties. We serve the suburban areas most affected by summer storm cells.</li>
+        <li><strong>Rockford</strong> — Northern Illinois' second-largest metro area sees frequent severe weather. We serve Rockford, Loves Park, Machesney Park, and Winnebago County.</li>
+        <li><strong>Peoria</strong> — Central Illinois hail events are common May through August. Serving Peoria, East Peoria, Pekin, Morton, and Tazewell County.</li>
+        <li><strong>Springfield</strong> — The state capital and surrounding Sangamon County. Also serving Decatur, Jacksonville, and Lincoln.</li>
+        <li><strong>Champaign-Urbana</strong> — East-central Illinois coverage including Champaign, Urbana, Rantoul, and Mahomet.</li>
+      </ul>
+
+      <h2>Illinois-Specific Roofing Challenges</h2>
+      <h3>Suburban Hail Storms</h3>
+      <p>Chicagoland's western suburbs are particularly vulnerable to supercell thunderstorms that produce large hail. These events can damage thousands of roofs in a single evening. Our experience managing large-volume storm response means we can handle neighborhood-wide damage efficiently while maintaining quality on every job.</p>
+
+      <h3>Wind Damage</h3>
+      <p>Illinois' flat terrain means wind speeds during storms can be exceptionally high. Straight-line winds (derechos) regularly exceed 70 mph and can strip shingles, damage ridge caps, and lift flashing. We install high-wind-rated roofing systems and ensure proper nailing patterns to meet Illinois building code requirements.</p>
+
+      <h3>Tornado Recovery</h3>
+      <p>Illinois ranks among the top states for tornado activity. When tornadoes strike, our emergency response teams deploy immediately for tarping and damage assessment, and we work with FEMA and insurance carriers to ensure homeowners receive maximum recovery assistance.</p>
+
+      <h2>Insurance Claims in Illinois</h2>
+      <p>Illinois law protects homeowners' right to choose their own contractor after storm damage — you are not required to use your insurance company's preferred vendor list. We work with all major Illinois carriers and have extensive experience supplementing underpaid claims. Our documentation process ensures your adjuster sees every item of damage.</p>
+
+      <div class="location-cta">
+        <h2>Get Your Free Roof Inspection in Illinois</h2>
+        <p>From the Chicago suburbs to downstate communities, schedule your no-obligation inspection today.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+        <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</BaseLayout>
+
+<style>
+  .page-header { background: var(--navy); color: var(--white); padding: 3rem 1.5rem; text-align: center; }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .location-content { max-width: 800px; margin: 0 auto; }
+  .location-content h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .location-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .location-content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .location-content ul { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .location-content li { list-style: disc; margin-bottom: 0.75rem; font-size: 1.05rem; line-height: 1.6; }
+  .location-cta { background: var(--navy); color: var(--white); padding: 2.5rem; border-radius: var(--radius); text-align: center; margin-top: 3rem; }
+  .location-cta h2 { color: var(--white); margin-top: 0; }
+  .location-cta p { color: var(--gray-200); }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Nebraska Roofing Services | Hail Damage Repair & Roof Replacement | Best Roofing Pros';
+const description = 'Best Roofing Pros provides expert hail damage repair, roof replacement, and insurance claim assistance in Omaha, Lincoln, Bellevue, and across Nebraska.';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Best Roofing Pros LLC — Nebraska",
+  "telephone": "+1-612-400-9871",
+  "url": "https://getaroofingpro.com/locations/nebraska",
+  "areaServed": { "@type": "State", "name": "Nebraska" },
+  "address": { "@type": "PostalAddress", "addressRegion": "NE", "addressCountry": "US" }
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Services in Nebraska</h1>
+      <p>Protecting Cornhusker State homes from severe weather — Omaha to Lincoln and beyond.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container location-content">
+      <h2>Nebraska's Hail Damage &amp; Roofing Specialists</h2>
+      <p>Nebraska sits squarely in the path of severe weather systems that form over the Great Plains. The state experiences some of the nation's most frequent and damaging hail events, along with tornadoes and intense wind storms that can devastate residential roofing. Best Roofing Pros LLC brings specialized storm damage expertise to Nebraska homeowners who need a roofer they can trust after weather strikes.</p>
+
+      <p>Our Nebraska coverage is anchored by crews in the Omaha-Lincoln corridor, with the ability to serve communities across the state. We work closely with Nebraska insurance carriers and understand the local claim process inside and out.</p>
+
+      <h2>Cities We Serve in Nebraska</h2>
+      <ul>
+        <li><strong>Omaha</strong> — Nebraska's largest city and metro. Serving Omaha, Bellevue, Papillion, La Vista, Ralston, Gretna, and all of Douglas and Sarpy counties. The Omaha metro is one of the most hail-active urban areas in the nation.</li>
+        <li><strong>Lincoln</strong> — The state capital and Lancaster County. Serving Lincoln, Waverly, Hickman, and Seward.</li>
+        <li><strong>Grand Island</strong> — Central Nebraska's largest city, in the heart of the state's most active severe weather zone. Also serving Hastings, Kearney, and the Tri-Cities area.</li>
+        <li><strong>Fremont</strong> — Dodge County and the communities between Omaha and Norfolk.</li>
+        <li><strong>Norfolk &amp; Columbus</strong> — Northeast and central Nebraska coverage for communities that are often underserved by quality roofing contractors after storms.</li>
+      </ul>
+
+      <h2>Nebraska-Specific Roofing Challenges</h2>
+      <h3>Supercell Hail Storms</h3>
+      <p>Nebraska is a supercell breeding ground. The state's geography — flat terrain with warm, moist air from the south colliding with dry air from the Rockies — creates the perfect conditions for hail-producing thunderstorms. Hailstones exceeding 2 inches in diameter are documented multiple times per year. We recommend and install Class 4 impact-resistant shingles as the standard for Nebraska homes, and most Nebraska insurance carriers offer premium reductions for these products.</p>
+
+      <h3>Tornado Activity</h3>
+      <p>Nebraska averages 50+ tornadoes per year, primarily from May through August. While the tornado itself affects a narrow path, the parent supercell storm can produce hail and wind damage across a much wider area. Our emergency response protocols ensure we can deploy crews within hours of a major storm to begin tarping and assessment.</p>
+
+      <h3>Extreme Temperature Range</h3>
+      <p>Nebraska experiences temperature extremes from -20°F in winter to 105°F in summer — a range that punishes roofing materials. Proper material selection, ventilation design, and installation technique are critical to ensuring a Nebraska roof performs through these extremes. We factor the state's unique climate into every project specification.</p>
+
+      <div class="location-cta">
+        <h2>Get Your Free Roof Inspection in Nebraska</h2>
+        <p>Nebraska hail season hits hard. Make sure your roof is ready — schedule a free inspection today.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+        <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</BaseLayout>
+
+<style>
+  .page-header { background: var(--navy); color: var(--white); padding: 3rem 1.5rem; text-align: center; }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .location-content { max-width: 800px; margin: 0 auto; }
+  .location-content h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .location-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .location-content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .location-content ul { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .location-content li { list-style: disc; margin-bottom: 0.75rem; font-size: 1.05rem; line-height: 1.6; }
+  .location-cta { background: var(--navy); color: var(--white); padding: 2.5rem; border-radius: var(--radius); text-align: center; margin-top: 3rem; }
+  .location-cta h2 { color: var(--white); margin-top: 0; }
+  .location-cta p { color: var(--gray-200); }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Minnesota Roofing Services | Storm Damage Repair & Roof Replacement | Best Roofing Pros';
+const description = 'Best Roofing Pros provides expert storm damage repair, roof replacement, and insurance claim assistance in Minneapolis, St. Paul, Rochester, Duluth, and across Minnesota.';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Best Roofing Pros LLC — Minnesota",
+  "telephone": "+1-612-400-9871",
+  "url": "https://getaroofingpro.com/locations/minnesota",
+  "areaServed": {
+    "@type": "State",
+    "name": "Minnesota"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Minneapolis",
+    "addressRegion": "MN",
+    "addressCountry": "US"
+  }
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Services in Minnesota</h1>
+      <p>Headquartered in Minneapolis — serving the entire state with storm damage expertise.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container location-content">
+      <h2>Minnesota's Trusted Storm Damage Roofing Company</h2>
+      <p>Minnesota is home to Best Roofing Pros LLC, and it's where we've built our reputation as a leading storm damage restoration company. With headquarters in <strong>Minneapolis</strong>, we have the local knowledge, relationships, and rapid-response capability to serve homeowners across the entire state.</p>
+
+      <p>Minnesota's weather puts roofs to the test like few other states can. Long, harsh winters bring heavy snow loads and ice dams that stress roofing materials to their breaking point. Spring and summer bring severe thunderstorms with damaging hail — Minnesota regularly ranks among the top states for hail claims. Our crews understand these conditions intimately because we live here too.</p>
+
+      <h2>Cities We Serve in Minnesota</h2>
+      <ul>
+        <li><strong>Minneapolis &amp; St. Paul</strong> — Our home base. Same-day inspections available throughout the Twin Cities metro, including Bloomington, Plymouth, Eagan, Brooklyn Park, Maple Grove, Woodbury, and Lakeville.</li>
+        <li><strong>Rochester</strong> — Southern Minnesota's largest city frequently sees hail events. We maintain crews ready to respond to the Rochester, Byron, and Stewartville area.</li>
+        <li><strong>Duluth</strong> — Lake Superior creates unique weather patterns that challenge roofs. We serve Duluth, Superior (WI), and the North Shore communities.</li>
+        <li><strong>St. Cloud</strong> — Central Minnesota's hail corridor keeps us busy every storm season. Coverage includes St. Cloud, Sartell, Sauk Rapids, and Waite Park.</li>
+        <li><strong>Mankato</strong> — Serving the Greater Mankato area including North Mankato, Eagle Lake, and surrounding Blue Earth County communities.</li>
+      </ul>
+
+      <h2>Minnesota-Specific Roofing Challenges</h2>
+      <h3>Ice Dams &amp; Winter Damage</h3>
+      <p>Minnesota's freeze-thaw cycles create ice dams that can cause severe interior water damage. We install proper ice and water shield underlayment, ensure adequate attic ventilation, and repair ice dam damage when it occurs. Prevention starts with the right roofing system and proper installation.</p>
+
+      <h3>Hail Damage</h3>
+      <p>The Twin Cities metro and southern Minnesota sit in one of the nation's most active hail corridors. We recommend Class 4 impact-resistant shingles for Minnesota homes and work with insurance carriers to get these upgrades covered when replacing storm-damaged roofs.</p>
+
+      <h3>Heavy Snow Loads</h3>
+      <p>Minnesota building codes require roofs rated for significant snow loads. When we install a new roof, we verify that the deck, trusses, and materials are appropriate for our winter conditions. We also address ventilation issues that can lead to uneven snowmelt and structural concerns.</p>
+
+      <h2>Insurance Claims in Minnesota</h2>
+      <p>We work with all major carriers operating in Minnesota, including State Farm, Allstate, American Family, Farmers, Auto-Owners, and more. Minnesota insurance regulations give homeowners strong protections, and we know how to use those regulations to ensure your claim is handled fairly. From initial filing through supplemental claims, we advocate for you every step of the way.</p>
+
+      <div class="location-cta">
+        <h2>Get Your Free Roof Inspection in Minnesota</h2>
+        <p>Whether you're in downtown Minneapolis or rural Minnesota, we'll come to you. Schedule your free inspection today.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+        <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .location-content { max-width: 800px; margin: 0 auto; }
+  .location-content h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .location-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .location-content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .location-content ul { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .location-content li { list-style: disc; margin-bottom: 0.75rem; font-size: 1.05rem; line-height: 1.6; }
+  .location-cta {
+    background: var(--navy);
+    color: var(--white);
+    padding: 2.5rem;
+    border-radius: var(--radius);
+    text-align: center;
+    margin-top: 3rem;
+  }
+  .location-cta h2 { color: var(--white); margin-top: 0; }
+  .location-cta p { color: var(--gray-200); }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

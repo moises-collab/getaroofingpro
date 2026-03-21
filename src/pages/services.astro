@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'Roofing Services | Storm Damage, Roof Replacement & Insurance Claims | Best Roofing Pros';
+const description = 'Full-service roofing company offering storm damage repair, roof replacement, insurance claim assistance, inspections, and gutter installation across MN, IL, MO, KS, WI, IA & NE.';
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Our Roofing Services</h1>
+      <p>Comprehensive roofing solutions for Midwest homeowners — from inspections to full replacements.</p>
+    </div>
+  </section>
+
+  <section class="section" id="storm-damage">
+    <div class="container service-detail">
+      <h2>Storm Damage Repair</h2>
+      <p>Midwest weather doesn't hold back — and neither do we. When hail, high winds, or severe storms damage your roof, our crews respond fast. We provide emergency tarping to prevent interior water damage, conduct thorough damage assessments with photo documentation, and complete permanent repairs using manufacturer-approved materials and methods.</p>
+      <p>Common storm damage we repair includes:</p>
+      <ul>
+        <li>Hail-damaged shingles (bruising, cracking, granule loss)</li>
+        <li>Wind-lifted or missing shingles and ridge caps</li>
+        <li>Damaged flashing around chimneys, vents, and skylights</li>
+        <li>Fallen debris damage from trees and branches</li>
+        <li>Ice dam damage and related leaks</li>
+      </ul>
+      <p>Every storm damage repair is backed by our workmanship warranty and coordinated with your insurance carrier for seamless claim processing.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="roof-replacement">
+    <div class="container service-detail">
+      <h2>Roof Replacement</h2>
+      <p>When repair isn't enough, a full roof replacement protects your home for decades. We install a range of roofing systems designed for Midwest conditions:</p>
+      <ul>
+        <li><strong>Asphalt Shingles</strong> — The most popular choice. We install architectural and designer shingles from GAF, Owens Corning, and CertainTeed with Class 4 impact resistance ratings.</li>
+        <li><strong>Metal Roofing</strong> — Standing seam and metal shingle systems that withstand extreme hail and wind. Ideal for homeowners seeking 40-60 year lifespans.</li>
+        <li><strong>Flat Roof Systems</strong> — TPO, EPDM, and modified bitumen for low-slope residential applications, garages, and additions.</li>
+      </ul>
+      <p>Our installation process includes full tear-off of old materials, deck inspection and repair, ice and water shield installation in critical areas, proper ventilation assessment, and a final walkthrough with the homeowner.</p>
+    </div>
+  </section>
+
+  <section class="section" id="insurance-claims">
+    <div class="container service-detail">
+      <h2>Insurance Claim Assistance</h2>
+      <p>Filing and managing an insurance claim is one of the most stressful parts of storm damage recovery. Our experienced team handles the heavy lifting so you don't have to.</p>
+      <h3>Our Insurance Process</h3>
+      <ol>
+        <li><strong>Free Damage Inspection</strong> — We assess your roof and document all damage with detailed photos and measurements.</li>
+        <li><strong>Claim Filing Support</strong> — We help you file your claim with the right documentation to get it approved.</li>
+        <li><strong>Adjuster Meeting</strong> — We meet your insurance adjuster on-site to ensure nothing is overlooked during their inspection.</li>
+        <li><strong>Supplement Filing</strong> — If your claim is underpaid, we file supplements with additional documentation to get you the full amount owed.</li>
+        <li><strong>Project Completion</strong> — Once approved, we complete all repairs or replacement and handle the final insurance paperwork.</li>
+      </ol>
+      <p>We work with all major insurance carriers including State Farm, Allstate, Farmers, USAA, American Family, and many more.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="inspections">
+    <div class="container service-detail">
+      <h2>Free Roof Inspections</h2>
+      <p>Not sure if your roof has storm damage? Schedule a free, no-obligation inspection. Our trained inspectors will:</p>
+      <ul>
+        <li>Examine your roof for hail, wind, and weather damage</li>
+        <li>Check flashing, vents, gutters, and soffits</li>
+        <li>Inspect your attic for signs of leaks or ventilation issues</li>
+        <li>Provide a detailed photo report of findings</li>
+        <li>Give an honest recommendation — even if it's "your roof is fine"</li>
+      </ul>
+      <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary">Schedule Free Inspection</a>
+    </div>
+  </section>
+
+  <section class="section" id="gutters">
+    <div class="container service-detail">
+      <h2>Gutter Installation &amp; Repair</h2>
+      <p>A great roof needs a great gutter system. We install seamless aluminum gutters in a variety of colors to match your home's exterior, along with gutter guards to reduce maintenance. Our gutter services include:</p>
+      <ul>
+        <li>Seamless gutter installation (5" and 6" profiles)</li>
+        <li>Gutter guard and leaf protection systems</li>
+        <li>Downspout installation and rerouting</li>
+        <li>Fascia and soffit repair and replacement</li>
+        <li>Gutter repair and reattachment</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Get Started With a Free Inspection</h2>
+      <p>Whether you need storm damage repair, a full replacement, or just want peace of mind, we're here to help.</p>
+      <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+      <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .service-detail { max-width: 800px; margin: 0 auto; }
+  .service-detail h2 { margin-bottom: 1rem; }
+  .service-detail h3 { margin-top: 1.5rem; margin-bottom: 0.75rem; }
+  .service-detail p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .service-detail ul, .service-detail ol {
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .service-detail li {
+    margin-bottom: 0.5rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    list-style: disc;
+  }
+  .service-detail ol li { list-style: decimal; }
+  .cta-section {
+    background: var(--navy);
+    color: var(--white);
+    padding: 4rem 1.5rem;
+    margin-top: 0;
+  }
+  .cta-section h2 { color: var(--white); margin-bottom: 1rem; }
+  .cta-section p { color: var(--gray-200); max-width: 600px; margin: 0 auto 1.5rem; font-size: 1.1rem; }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

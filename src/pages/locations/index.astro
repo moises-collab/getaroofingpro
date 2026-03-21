@@ -1,0 +1,88 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Service Areas | Roofing Services in MN, IL, MO, KS, WI, IA & NE | Best Roofing Pros';
+const description = 'Best Roofing Pros LLC provides storm damage roof repair, replacement, and insurance claim assistance across Minnesota, Illinois, Missouri, Kansas, Wisconsin, Iowa, and Nebraska.';
+
+const states = [
+  { slug: 'minnesota', name: 'Minnesota', abbr: 'MN', cities: 'Minneapolis, St. Paul, Rochester, Duluth, St. Cloud, Bloomington, Plymouth', tagline: 'Our home state — headquartered in the Twin Cities.' },
+  { slug: 'illinois', name: 'Illinois', abbr: 'IL', cities: 'Chicago suburbs, Springfield, Peoria, Rockford, Champaign, Naperville', tagline: 'Serving Chicagoland and beyond after every storm season.' },
+  { slug: 'missouri', name: 'Missouri', abbr: 'MO', cities: 'St. Louis, Kansas City, Springfield, Columbia, Joplin, Independence', tagline: 'Tornado Alley meets our storm damage expertise.' },
+  { slug: 'kansas', name: 'Kansas', abbr: 'KS', cities: 'Wichita, Overland Park, Topeka, Olathe, Lawrence, Manhattan', tagline: "Hail capital of the Midwest — we're ready year-round." },
+  { slug: 'wisconsin', name: 'Wisconsin', abbr: 'WI', cities: 'Milwaukee, Madison, Green Bay, Kenosha, Appleton, Racine', tagline: 'Built tough for Wisconsin winters and summer storms.' },
+  { slug: 'iowa', name: 'Iowa', abbr: 'IA', cities: 'Des Moines, Cedar Rapids, Davenport, Iowa City, Waterloo, Sioux City', tagline: "From the Quad Cities to Des Moines, we've got Iowa covered." },
+  { slug: 'nebraska', name: 'Nebraska', abbr: 'NE', cities: 'Omaha, Lincoln, Bellevue, Grand Island, Kearney, Fremont', tagline: 'Protecting Cornhusker State homes from severe weather.' },
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Our Service Areas</h1>
+      <p>Trusted roofing services across 7 Midwest states — with local crews ready to respond.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="states-grid">
+        {states.map((state) => (
+          <a href={`/locations/${state.slug}`} class="state-card">
+            <span class="state-abbr">{state.abbr}</span>
+            <h2>{state.name}</h2>
+            <p class="state-tagline">{state.tagline}</p>
+            <p class="state-cities">{state.cities}</p>
+            <span class="card-link">View details &rarr;</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Don't See Your City Listed?</h2>
+      <p>We may still serve your area. Contact us to find out if we have a crew near you.</p>
+      <a href="/contact" class="btn btn-primary btn-lg">Contact Us</a>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .states-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+  .state-card {
+    display: block;
+    background: var(--white);
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 2rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+  }
+  .state-card:hover { border-color: var(--red); box-shadow: var(--shadow-lg); color: var(--navy); }
+  .state-abbr { font-family: var(--font-heading); font-size: 2rem; font-weight: 800; color: var(--gold); }
+  .state-card h2 { font-size: 1.4rem; margin: 0.25rem 0 0.5rem; }
+  .state-tagline { font-weight: 500; color: var(--gray-800); margin-bottom: 0.5rem; }
+  .state-cities { color: var(--gray-600); font-size: 0.9rem; margin-bottom: 1rem; }
+  .card-link { color: var(--red); font-weight: 600; font-size: 0.9rem; }
+  .cta-section {
+    background: var(--navy);
+    color: var(--white);
+    padding: 4rem 1.5rem;
+    margin-top: 0;
+  }
+  .cta-section h2 { color: var(--white); margin-bottom: 1rem; }
+  .cta-section p { color: var(--gray-200); max-width: 600px; margin: 0 auto 1.5rem; font-size: 1.1rem; }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const title = 'About Best Roofing Pros LLC | Midwest Storm Damage Roofing Experts';
+const description = 'Learn about Best Roofing Pros LLC — a licensed, insured roofing company specializing in storm damage restoration and insurance claims across Minnesota, Illinois, Missouri, Kansas, Wisconsin, Iowa, and Nebraska.';
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>About Best Roofing Pros LLC</h1>
+      <p>Midwest-rooted. Storm-tested. Homeowner-focused.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container about-content">
+      <div class="about-text">
+        <h2>Built for the Midwest</h2>
+        <p>Best Roofing Pros LLC was founded with a clear mission: to help Midwest homeowners recover from storm damage quickly, affordably, and with zero stress. Headquartered in <strong>Minneapolis, Minnesota</strong>, we've grown to serve homeowners across <strong>seven states</strong> — Minnesota, Illinois, Missouri, Kansas, Wisconsin, Iowa, and Nebraska.</p>
+        <p>The Midwest sees some of the nation's most severe weather. From the hail corridors of Kansas and Nebraska to the violent spring storms that sweep through Iowa and Missouri, our region demands roofing contractors who truly understand local weather patterns, building codes, and insurance processes. That's exactly what we deliver.</p>
+
+        <h2>Our Story</h2>
+        <p>We started as a small crew doing roof repairs in the Twin Cities metro. As word spread about our quality work and honest insurance guidance, homeowners in neighboring states started calling. Today, we have trained local crews positioned across all seven of our service states, ready to respond within 24 hours of a major storm event.</p>
+        <p>What sets us apart isn't just our roofing expertise — it's our commitment to being your advocate. When an insurance adjuster undervalues your claim, we fight for what's fair. When another contractor cuts corners, we do it right. When you're overwhelmed after a storm, we guide you through every step.</p>
+
+        <h2>What Drives Us</h2>
+        <ul class="values-list">
+          <li><strong>Integrity First:</strong> Honest assessments, transparent pricing, and no pressure sales tactics. If your roof doesn't need replacing, we'll tell you.</li>
+          <li><strong>Quality Craftsmanship:</strong> We use premium materials from trusted manufacturers and follow strict installation standards. Every roof we install is built to outlast the next storm.</li>
+          <li><strong>Insurance Expertise:</strong> Our team has deep experience working with all major insurance carriers. We document damage thoroughly and supplement claims when adjusters miss items.</li>
+          <li><strong>Community Commitment:</strong> We live and work in the same Midwest communities we serve. Our reputation is our most valuable asset, and we protect it on every single job.</li>
+        </ul>
+
+        <h2>Licensed &amp; Insured Across 7 States</h2>
+        <p>Best Roofing Pros LLC maintains active contractor licenses, comprehensive general liability insurance, and workers' compensation coverage in every state we operate. We're bonded where required and carry manufacturer certifications that enable us to offer extended warranty coverage on materials and labor.</p>
+
+        <h2>Our Service Area</h2>
+        <p>We proudly serve homeowners in:</p>
+        <ul class="states-list">
+          <li><a href="/locations/minnesota"><strong>Minnesota</strong></a> — Twin Cities metro, Rochester, Duluth, St. Cloud, and surrounding communities</li>
+          <li><a href="/locations/illinois"><strong>Illinois</strong></a> — Chicago suburbs, Springfield, Peoria, Rockford, and Champaign-Urbana</li>
+          <li><a href="/locations/missouri"><strong>Missouri</strong></a> — St. Louis metro, Kansas City, Springfield, Columbia, and Joplin</li>
+          <li><a href="/locations/kansas"><strong>Kansas</strong></a> — Wichita, Overland Park, Topeka, Lawrence, and Manhattan</li>
+          <li><a href="/locations/wisconsin"><strong>Wisconsin</strong></a> — Milwaukee, Madison, Green Bay, Kenosha, and Appleton</li>
+          <li><a href="/locations/iowa"><strong>Iowa</strong></a> — Des Moines, Cedar Rapids, Davenport, Iowa City, and Waterloo</li>
+          <li><a href="/locations/nebraska"><strong>Nebraska</strong></a> — Omaha, Lincoln, Bellevue, Grand Island, and Kearney</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container text-center">
+      <h2>Work With a Roofer You Can Trust</h2>
+      <p>Schedule your free, no-obligation roof inspection today and see the Best Roofing Pros difference.</p>
+      <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+      <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .about-content { max-width: 800px; margin: 0 auto; }
+  .about-text h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .about-text p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .values-list, .states-list { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .values-list li, .states-list li {
+    margin-bottom: 0.75rem;
+    font-size: 1.05rem;
+    line-height: 1.6;
+    list-style: disc;
+  }
+  .states-list a { color: var(--red); font-weight: 500; }
+  .cta-section {
+    background: var(--navy);
+    color: var(--white);
+    padding: 4rem 1.5rem;
+    margin-top: 0;
+  }
+  .cta-section h2 { color: var(--white); margin-bottom: 1rem; }
+  .cta-section p { color: var(--gray-200); max-width: 600px; margin: 0 auto 1.5rem; font-size: 1.1rem; }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

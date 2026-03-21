@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Wisconsin Roofing Services | Storm Damage Repair & Roof Replacement | Best Roofing Pros';
+const description = 'Best Roofing Pros provides storm damage repair, roof replacement, and insurance claim assistance in Milwaukee, Madison, Green Bay, and across Wisconsin.';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Best Roofing Pros LLC — Wisconsin",
+  "telephone": "+1-612-400-9871",
+  "url": "https://getaroofingpro.com/locations/wisconsin",
+  "areaServed": { "@type": "State", "name": "Wisconsin" },
+  "address": { "@type": "PostalAddress", "addressRegion": "WI", "addressCountry": "US" }
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Services in Wisconsin</h1>
+      <p>Built tough for Wisconsin winters — and ready for summer storm season.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container location-content">
+      <h2>Wisconsin's Storm Damage Roofing Professionals</h2>
+      <p>Wisconsin's climate demands roofing systems that can handle it all — from heavy Lake Michigan snowfall to severe summer thunderstorms that roll across the state from the west. Best Roofing Pros LLC serves Wisconsin homeowners with the same storm damage expertise and insurance claim advocacy that has made us trusted across the Midwest.</p>
+
+      <p>Our proximity to Wisconsin from our Minneapolis headquarters means fast response times for the western and southern parts of the state, and we maintain positioned crews in the Milwaukee and Green Bay metros for statewide coverage.</p>
+
+      <h2>Cities We Serve in Wisconsin</h2>
+      <ul>
+        <li><strong>Milwaukee</strong> — Wisconsin's largest city and surrounding Waukesha County. Serving Milwaukee, Wauwatosa, West Allis, Brookfield, New Berlin, Waukesha, Menomonee Falls, and all of southeastern Wisconsin.</li>
+        <li><strong>Madison</strong> — The state capital and Dane County. Also serving Middleton, Sun Prairie, Fitchburg, Verona, and Oregon.</li>
+        <li><strong>Green Bay</strong> — Northeastern Wisconsin, including Green Bay, De Pere, Ashwaubenon, Howard, and Appleton.</li>
+        <li><strong>Kenosha &amp; Racine</strong> — The southern Wisconsin corridor between Milwaukee and Chicago. Serving Kenosha, Racine, Mount Pleasant, and Pleasant Prairie.</li>
+        <li><strong>Eau Claire &amp; La Crosse</strong> — Western Wisconsin communities near our Minneapolis base, allowing rapid response times after storms.</li>
+      </ul>
+
+      <h2>Wisconsin-Specific Roofing Challenges</h2>
+      <h3>Lake Effect Weather</h3>
+      <p>Communities near Lake Michigan experience unique weather patterns including heavier snowfall, ice storms, and wind-driven rain that inland areas don't face. We design roofing solutions with enhanced waterproofing and wind resistance for lakefront and near-lake properties throughout southeastern Wisconsin.</p>
+
+      <h3>Ice &amp; Snow Management</h3>
+      <p>Like our home state of Minnesota, Wisconsin winters create ice dam conditions that can lead to interior water damage. Proper ventilation, ice and water shield underlayment, and appropriate insulation are critical. We address all three on every Wisconsin roof installation to prevent costly winter damage.</p>
+
+      <h3>Summer Severe Storms</h3>
+      <p>Wisconsin's summer storm season runs from May through September, with the most severe activity in June and July. These storms produce damaging hail, high winds, and occasional tornadoes. Our Wisconsin teams are trained in rapid post-storm response — getting to affected neighborhoods quickly to prevent secondary damage from exposed roof areas.</p>
+
+      <div class="location-cta">
+        <h2>Get Your Free Roof Inspection in Wisconsin</h2>
+        <p>From Milwaukee to Madison and beyond — schedule your free inspection today.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+        <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</BaseLayout>
+
+<style>
+  .page-header { background: var(--navy); color: var(--white); padding: 3rem 1.5rem; text-align: center; }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .location-content { max-width: 800px; margin: 0 auto; }
+  .location-content h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .location-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .location-content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .location-content ul { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .location-content li { list-style: disc; margin-bottom: 0.75rem; font-size: 1.05rem; line-height: 1.6; }
+  .location-cta { background: var(--navy); color: var(--white); padding: 2.5rem; border-radius: var(--radius); text-align: center; margin-top: 3rem; }
+  .location-cta h2 { color: var(--white); margin-top: 0; }
+  .location-cta p { color: var(--gray-200); }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

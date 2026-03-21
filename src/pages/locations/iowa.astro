@@ -1,0 +1,81 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Iowa Roofing Services | Storm Damage Repair & Roof Replacement | Best Roofing Pros';
+const description = 'Best Roofing Pros provides storm damage repair, roof replacement, and insurance claim assistance in Des Moines, Cedar Rapids, Davenport, and across Iowa.';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Best Roofing Pros LLC — Iowa",
+  "telephone": "+1-612-400-9871",
+  "url": "https://getaroofingpro.com/locations/iowa",
+  "areaServed": { "@type": "State", "name": "Iowa" },
+  "address": { "@type": "PostalAddress", "addressRegion": "IA", "addressCountry": "US" }
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Services in Iowa</h1>
+      <p>From the Quad Cities to Des Moines — trusted storm damage roofing across Iowa.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container location-content">
+      <h2>Iowa Storm Damage Roofing Experts</h2>
+      <p>Iowa's wide-open prairies make it uniquely vulnerable to severe weather. With nothing to slow storm systems moving across the Great Plains, Iowa homeowners face hail, straight-line winds, and tornadoes that can appear quickly and cause widespread roof damage. Best Roofing Pros LLC maintains a strong Iowa presence because we know the state needs roofing professionals who can respond fast and deliver lasting results.</p>
+
+      <p>Our Iowa operations are supported by crews positioned in the Des Moines and Cedar Rapids metros, with the ability to deploy additional resources from our Minnesota and Nebraska teams when large storm events require it.</p>
+
+      <h2>Cities We Serve in Iowa</h2>
+      <ul>
+        <li><strong>Des Moines</strong> — Iowa's capital and largest metro. Serving Des Moines, West Des Moines, Ankeny, Urbandale, Johnston, Waukee, and Polk County. The metro's growth has created extensive suburban neighborhoods that are frequently in the path of severe weather.</li>
+        <li><strong>Cedar Rapids</strong> — Eastern Iowa's hub, still rebuilding and strengthening after the 2020 derecho. Serving Cedar Rapids, Marion, Hiawatha, and Linn County.</li>
+        <li><strong>Davenport &amp; Quad Cities</strong> — The Iowa side of the Quad Cities, including Davenport, Bettendorf, and Scott County. The Mississippi River corridor generates intense storm cells.</li>
+        <li><strong>Iowa City</strong> — Home of the University of Iowa. Serving Iowa City, Coralville, North Liberty, and Johnson County.</li>
+        <li><strong>Waterloo &amp; Cedar Falls</strong> — The Black Hawk County metro, also covering Waverly, Independence, and surrounding communities.</li>
+        <li><strong>Sioux City</strong> — Western Iowa coverage, including Sioux City, South Sioux City (NE), and the tristate area.</li>
+      </ul>
+
+      <h2>Iowa-Specific Roofing Challenges</h2>
+      <h3>Derecho Events</h3>
+      <p>The August 2020 derecho demonstrated Iowa's vulnerability to catastrophic wind events. With sustained winds over 100 mph across a wide swath of the state, hundreds of thousands of homes were damaged. We were among the first contractors to respond and completed hundreds of roof replacements in the aftermath. We install roofing systems designed to withstand extreme wind uplift and help homeowners prepare for the next major event.</p>
+
+      <h3>Hail Corridors</h3>
+      <p>Central and western Iowa sit in active hail corridors where supercell thunderstorms regularly produce damaging hailstones. Our recommended Class 4 impact-resistant shingles can save Iowa homeowners on insurance premiums while providing genuine protection against hail damage.</p>
+
+      <h3>Agricultural Community Needs</h3>
+      <p>Many Iowa homeowners live in rural areas where contractor availability after storms is limited. Our mobile crews can reach communities throughout Iowa, ensuring rural homeowners get the same quality service and insurance advocacy as those in the metros.</p>
+
+      <div class="location-cta">
+        <h2>Get Your Free Roof Inspection in Iowa</h2>
+        <p>Iowa storms don't wait for a convenient time. Get your roof inspected now — it's free and takes less than an hour.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+        <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</BaseLayout>
+
+<style>
+  .page-header { background: var(--navy); color: var(--white); padding: 3rem 1.5rem; text-align: center; }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .location-content { max-width: 800px; margin: 0 auto; }
+  .location-content h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .location-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .location-content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .location-content ul { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .location-content li { list-style: disc; margin-bottom: 0.75rem; font-size: 1.05rem; line-height: 1.6; }
+  .location-cta { background: var(--navy); color: var(--white); padding: 2.5rem; border-radius: var(--radius); text-align: center; margin-top: 3rem; }
+  .location-cta h2 { color: var(--white); margin-top: 0; }
+  .location-cta p { color: var(--gray-200); }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

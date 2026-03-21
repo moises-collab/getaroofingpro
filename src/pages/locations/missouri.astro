@@ -1,0 +1,80 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Missouri Roofing Services | Storm Damage Repair & Roof Replacement | Best Roofing Pros';
+const description = 'Best Roofing Pros provides storm damage repair, roof replacement, and insurance claim assistance in St. Louis, Kansas City, Springfield, and across Missouri.';
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Best Roofing Pros LLC — Missouri",
+  "telephone": "+1-612-400-9871",
+  "url": "https://getaroofingpro.com/locations/missouri",
+  "areaServed": { "@type": "State", "name": "Missouri" },
+  "address": { "@type": "PostalAddress", "addressRegion": "MO", "addressCountry": "US" }
+};
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Services in Missouri</h1>
+      <p>From St. Louis to KC — storm damage roofing experts across the Show-Me State.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container location-content">
+      <h2>Missouri Storm Damage Roofing Specialists</h2>
+      <p>Missouri's position at the heart of Tornado Alley makes it one of the most storm-damaged states in the country. Severe thunderstorms, large hail, and tornadoes are not occasional events — they're seasonal certainties. Best Roofing Pros LLC has dedicated Missouri crews positioned in both the St. Louis and Kansas City metros, ready to respond fast when storms hit.</p>
+
+      <p>Our Missouri operations focus on what we do best: rapid storm response, meticulous damage documentation, assertive insurance claim management, and quality roof installations that are built to handle the next storm. Missouri homeowners choose us because we combine Midwest values with professional-grade expertise.</p>
+
+      <h2>Cities We Serve in Missouri</h2>
+      <ul>
+        <li><strong>St. Louis Metro</strong> — St. Louis, St. Charles, O'Fallon, Florissant, Chesterfield, Ballwin, Wildwood, and throughout St. Louis County. The metro's position near the Mississippi River corridor generates unique storm patterns.</li>
+        <li><strong>Kansas City Metro</strong> — Kansas City, Independence, Lee's Summit, Blue Springs, Liberty, Gladstone, and the eastern KC suburbs. We also serve the Kansas side from our Kansas operations.</li>
+        <li><strong>Springfield</strong> — Southwest Missouri sees some of the state's most severe weather, including the path of the 2011 Joplin tornado. Serving Springfield, Nixa, Ozark, and Republic.</li>
+        <li><strong>Columbia</strong> — Central Missouri's college town and surrounding Boone County communities.</li>
+        <li><strong>Joplin</strong> — Jasper and Newton County, where severe weather awareness runs deep after the 2011 EF-5 tornado.</li>
+      </ul>
+
+      <h2>Missouri-Specific Roofing Challenges</h2>
+      <h3>Tornado Alley Storms</h3>
+      <p>Missouri averages 30+ tornadoes per year, and the severe thunderstorms that produce them bring destructive hail and wind to a far wider area. We install roofing systems rated for the extreme conditions Missouri homes face, including impact-resistant shingles and enhanced wind uplift protection.</p>
+
+      <h3>Humidity &amp; Moisture</h3>
+      <p>Missouri's hot, humid summers can accelerate algae growth on roofing materials and stress ventilation systems. We recommend and install algae-resistant shingles and ensure proper ridge and soffit ventilation on every Missouri project to extend roof lifespan.</p>
+
+      <h3>Insurance Landscape</h3>
+      <p>Missouri has experienced rising insurance premiums due to storm claim frequency. We help homeowners maximize their claim value so that out-of-pocket expenses are minimized. Our supplemental claim process regularly recovers thousands of dollars that initial adjuster estimates miss.</p>
+
+      <div class="location-cta">
+        <h2>Get Your Free Roof Inspection in Missouri</h2>
+        <p>If your Missouri home has been through a storm, don't wait. Schedule your free inspection today.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary btn-lg">Book Free Inspection</a>
+        <p class="cta-phone">Or call: <a href="tel:+16124009871"><strong>(612) 400-9871</strong></a></p>
+      </div>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</BaseLayout>
+
+<style>
+  .page-header { background: var(--navy); color: var(--white); padding: 3rem 1.5rem; text-align: center; }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .location-content { max-width: 800px; margin: 0 auto; }
+  .location-content h2 { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .location-content h3 { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .location-content p { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.7; }
+  .location-content ul { padding-left: 1.25rem; margin-bottom: 1.5rem; }
+  .location-content li { list-style: disc; margin-bottom: 0.75rem; font-size: 1.05rem; line-height: 1.6; }
+  .location-cta { background: var(--navy); color: var(--white); padding: 2.5rem; border-radius: var(--radius); text-align: center; margin-top: 3rem; }
+  .location-cta h2 { color: var(--white); margin-top: 0; }
+  .location-cta p { color: var(--gray-200); }
+  .cta-phone { margin-top: 1rem; }
+  .cta-phone a { color: var(--gold); }
+  .btn-lg { padding: 1rem 2.5rem; font-size: 1.1rem; }
+</style>

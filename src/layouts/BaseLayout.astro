@@ -1,0 +1,385 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  ogImage?: string;
+}
+
+const { title, description, canonical, ogImage = '/og-default.jpg' } = Astro.props;
+const canonicalURL = canonical || new URL(Astro.url.pathname, Astro.site).toString();
+
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "RoofingContractor",
+  "@id": "https://getaroofingpro.com/#organization",
+  "name": "Best Roofing Pros LLC",
+  "alternateName": "Get A Roofing Pro",
+  "url": "https://getaroofingpro.com",
+  "telephone": "+1-612-400-9871",
+  "email": "info@getaroofingpro.com",
+  "description": "Best Roofing Pros LLC specializes in storm damage restoration, roof replacement, and insurance claim assistance across Minnesota, Illinois, Missouri, Kansas, Wisconsin, Iowa, and Nebraska.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Minneapolis",
+    "addressLocality": "Minneapolis",
+    "addressRegion": "MN",
+    "postalCode": "55401",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 44.9778,
+    "longitude": -93.2650
+  },
+  "areaServed": [
+    { "@type": "State", "name": "Minnesota" },
+    { "@type": "State", "name": "Illinois" },
+    { "@type": "State", "name": "Missouri" },
+    { "@type": "State", "name": "Kansas" },
+    { "@type": "State", "name": "Wisconsin" },
+    { "@type": "State", "name": "Iowa" },
+    { "@type": "State", "name": "Nebraska" }
+  ],
+  "serviceType": [
+    "Roof Replacement",
+    "Storm Damage Repair",
+    "Insurance Claim Assistance",
+    "Roof Inspection",
+    "Emergency Roof Repair",
+    "Gutter Installation"
+  ],
+  "priceRange": "$$",
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "07:00",
+    "closes": "19:00"
+  },
+  "sameAs": []
+};
+---
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalURL} />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonicalURL} />
+  <meta property="og:site_name" content="Get A Roofing Pro" />
+  <meta property="og:image" content={new URL(ogImage, Astro.site).toString()} />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+  <!-- LocalBusiness Schema -->
+  <script type="application/ld+json" set:html={JSON.stringify(schema)} />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="/" class="logo" aria-label="Get A Roofing Pro - Home">
+        <span class="logo-icon">&#9751;</span>
+        <span class="logo-text">Get A Roofing Pro</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <ul class="nav-links" role="menubar">
+        <li role="none"><a href="/" role="menuitem">Home</a></li>
+        <li role="none"><a href="/services" role="menuitem">Services</a></li>
+        <li role="none" class="dropdown">
+          <a href="/locations" role="menuitem" aria-haspopup="true">Locations</a>
+          <ul class="dropdown-menu" role="menu">
+            <li role="none"><a href="/locations/minnesota" role="menuitem">Minnesota</a></li>
+            <li role="none"><a href="/locations/illinois" role="menuitem">Illinois</a></li>
+            <li role="none"><a href="/locations/missouri" role="menuitem">Missouri</a></li>
+            <li role="none"><a href="/locations/kansas" role="menuitem">Kansas</a></li>
+            <li role="none"><a href="/locations/wisconsin" role="menuitem">Wisconsin</a></li>
+            <li role="none"><a href="/locations/iowa" role="menuitem">Iowa</a></li>
+            <li role="none"><a href="/locations/nebraska" role="menuitem">Nebraska</a></li>
+          </ul>
+        </li>
+        <li role="none"><a href="/gallery" role="menuitem">Gallery</a></li>
+        <li role="none"><a href="/about" role="menuitem">About</a></li>
+        <li role="none"><a href="/contact" role="menuitem">Contact</a></li>
+        <li role="none"><a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="nav-cta" role="menuitem">Free Inspection</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <slot />
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Best Roofing Pros LLC</h3>
+        <p>Trusted storm damage restoration and roofing experts serving the Midwest since day one. Licensed, insured, and committed to quality.</p>
+        <p class="footer-phone">
+          <a href="tel:+16124009871" aria-label="Call us at 612-400-9871">&#9742; (612) 400-9871</a>
+        </p>
+        <p><a href="mailto:info@getaroofingpro.com">info@getaroofingpro.com</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Services</h3>
+        <ul>
+          <li><a href="/services#roof-replacement">Roof Replacement</a></li>
+          <li><a href="/services#storm-damage">Storm Damage Repair</a></li>
+          <li><a href="/services#insurance-claims">Insurance Claims</a></li>
+          <li><a href="/services#inspections">Roof Inspections</a></li>
+          <li><a href="/services#gutters">Gutter Installation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Service Areas</h3>
+        <ul>
+          <li><a href="/locations/minnesota">Minnesota</a></li>
+          <li><a href="/locations/illinois">Illinois</a></li>
+          <li><a href="/locations/missouri">Missouri</a></li>
+          <li><a href="/locations/kansas">Kansas</a></li>
+          <li><a href="/locations/wisconsin">Wisconsin</a></li>
+          <li><a href="/locations/iowa">Iowa</a></li>
+          <li><a href="/locations/nebraska">Nebraska</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/gallery">Project Gallery</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="https://calendly.com/getaroofingpro-info/free-roof-inspection">Book Free Inspection</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; {new Date().getFullYear()} Best Roofing Pros LLC. All rights reserved. | Serving MN, IL, MO, KS, WI, IA &amp; NE</p>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    if (toggle && navLinks) {
+      toggle.addEventListener('click', () => {
+        const expanded = toggle.getAttribute('aria-expanded') === 'true';
+        toggle.setAttribute('aria-expanded', String(!expanded));
+        navLinks.classList.toggle('open');
+      });
+    }
+  </script>
+</body>
+</html>
+
+<style is:global>
+  /* ===== CSS Reset ===== */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  /* ===== Brand Tokens ===== */
+  :root {
+    --navy: #1B2A4A;
+    --navy-dark: #0F1B33;
+    --red: #C41E3A;
+    --red-dark: #9B1730;
+    --gold: #D4A843;
+    --gold-light: #E8C96A;
+    --white: #FFFFFF;
+    --gray-50: #F8F9FA;
+    --gray-100: #F1F3F5;
+    --gray-200: #E9ECEF;
+    --gray-600: #6C757D;
+    --gray-800: #343A40;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --max-width: 1200px;
+    --radius: 8px;
+    --shadow: 0 2px 8px rgba(0,0,0,0.1);
+    --shadow-lg: 0 8px 32px rgba(0,0,0,0.12);
+  }
+
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--font-body);
+    color: var(--gray-800);
+    line-height: 1.6;
+    background: var(--white);
+    -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: var(--navy); text-decoration: none; transition: color 0.2s; }
+  a:hover { color: var(--red); }
+  ul { list-style: none; }
+  h1, h2, h3, h4 { font-family: var(--font-heading); color: var(--navy); line-height: 1.2; }
+  h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 800; }
+  h2 { font-size: clamp(1.5rem, 3.5vw, 2.4rem); font-weight: 700; }
+  h3 { font-size: clamp(1.1rem, 2.5vw, 1.5rem); font-weight: 600; }
+
+  /* ===== Header ===== */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--white);
+    border-bottom: 3px solid var(--red);
+    box-shadow: var(--shadow);
+  }
+  .nav-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0.75rem 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+  }
+  .logo { display: flex; align-items: center; gap: 0.5rem; font-family: var(--font-heading); font-weight: 700; font-size: 1.3rem; color: var(--navy); }
+  .logo-icon { font-size: 1.8rem; color: var(--red); }
+  .logo:hover { color: var(--navy); }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+  }
+  .nav-links a {
+    padding: 0.5rem 0.75rem;
+    font-weight: 500;
+    font-size: 0.95rem;
+    border-radius: var(--radius);
+    transition: background 0.2s, color 0.2s;
+  }
+  .nav-links a:hover { background: var(--gray-100); color: var(--red); }
+  .nav-cta {
+    background: var(--red) !important;
+    color: var(--white) !important;
+    padding: 0.5rem 1.25rem !important;
+    font-weight: 600 !important;
+    border-radius: var(--radius) !important;
+  }
+  .nav-cta:hover { background: var(--red-dark) !important; }
+
+  .dropdown { position: relative; }
+  .dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-lg);
+    min-width: 180px;
+    z-index: 100;
+    padding: 0.5rem 0;
+  }
+  .dropdown:hover .dropdown-menu { display: block; }
+  .dropdown-menu a { display: block; padding: 0.5rem 1rem; font-size: 0.9rem; }
+
+  .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 0.5rem; }
+  .hamburger, .hamburger::before, .hamburger::after {
+    display: block; width: 24px; height: 2px; background: var(--navy);
+    transition: transform 0.3s;
+  }
+  .hamburger { position: relative; }
+  .hamburger::before, .hamburger::after { content: ''; position: absolute; left: 0; }
+  .hamburger::before { top: -7px; }
+  .hamburger::after { top: 7px; }
+
+  @media (max-width: 768px) {
+    .nav-toggle { display: block; }
+    .nav-links {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: var(--white);
+      border-top: 1px solid var(--gray-200);
+      box-shadow: var(--shadow-lg);
+      padding: 1rem;
+      gap: 0;
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a { padding: 0.75rem 1rem; width: 100%; }
+    .dropdown-menu {
+      position: static;
+      box-shadow: none;
+      border: none;
+      padding-left: 1rem;
+    }
+    .dropdown:hover .dropdown-menu { display: block; }
+  }
+
+  /* ===== Footer ===== */
+  .site-footer {
+    background: var(--navy-dark);
+    color: var(--gray-200);
+    padding: 3rem 1.5rem 0;
+    margin-top: 4rem;
+  }
+  .footer-container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+    padding-bottom: 2rem;
+  }
+  .footer-col h3 { color: var(--gold); font-size: 1.1rem; margin-bottom: 1rem; }
+  .footer-col p, .footer-col a { color: var(--gray-200); font-size: 0.95rem; }
+  .footer-col a:hover { color: var(--gold); }
+  .footer-col ul li { margin-bottom: 0.4rem; }
+  .footer-phone a { font-size: 1.1rem; font-weight: 600; color: var(--gold); }
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+    padding: 1.25rem 0;
+    font-size: 0.85rem;
+    color: var(--gray-600);
+  }
+
+  /* ===== Utility Classes ===== */
+  .container { max-width: var(--max-width); margin: 0 auto; padding: 0 1.5rem; }
+  .section { padding: 4rem 0; }
+  .section-alt { background: var(--gray-50); }
+  .text-center { text-align: center; }
+  .btn {
+    display: inline-block;
+    padding: 0.875rem 2rem;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: var(--radius);
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.2s;
+    border: none;
+  }
+  .btn-primary { background: var(--red); color: var(--white); }
+  .btn-primary:hover { background: var(--red-dark); color: var(--white); }
+  .btn-secondary { background: var(--gold); color: var(--navy-dark); }
+  .btn-secondary:hover { background: var(--gold-light); color: var(--navy-dark); }
+  .btn-outline { background: transparent; border: 2px solid var(--white); color: var(--white); }
+  .btn-outline:hover { background: var(--white); color: var(--navy); }
+</style>
