@@ -1,0 +1,106 @@
+---
+import BaseLayout from './BaseLayout.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  date: string;
+  author?: string;
+  category?: string;
+}
+
+const { title, description, date, author = 'Best Roofing Pros Team', category = 'Roofing Tips' } = Astro.props;
+
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": title,
+  "description": description,
+  "datePublished": date,
+  "author": {
+    "@type": "Organization",
+    "name": "Best Roofing Pros LLC",
+    "url": "https://getaroofingpro.com"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Best Roofing Pros LLC",
+    "url": "https://getaroofingpro.com",
+    "logo": { "@type": "ImageObject", "url": "https://getaroofingpro.com/favicon.svg" }
+  }
+};
+---
+
+<BaseLayout title={`${title} | Best Roofing Pros Blog`} description={description}>
+  <article class="blog-post">
+    <header class="post-header">
+      <div class="container">
+        <span class="post-category">{category}</span>
+        <h1>{title}</h1>
+        <div class="post-meta">
+          <time datetime={date}>{new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+          <span class="meta-sep">|</span>
+          <span>{author}</span>
+        </div>
+      </div>
+    </header>
+    <div class="container post-content">
+      <slot />
+      <div class="post-cta">
+        <h2>Need a Roof Inspection?</h2>
+        <p>If your roof has been through a storm — or you just want peace of mind — schedule a free, no-obligation inspection with Best Roofing Pros.</p>
+        <a href="https://calendly.com/getaroofingpro-info/free-roof-inspection" class="btn btn-primary">Book Free Inspection</a>
+        <span class="post-cta-phone">Or call <a href="tel:+16124009871">(612) 400-9871</a></span>
+      </div>
+    </div>
+  </article>
+  <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+</BaseLayout>
+
+<style>
+  .post-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem 2.5rem;
+    text-align: center;
+  }
+  .post-header h1 { color: var(--white); margin-bottom: 0.75rem; max-width: 800px; margin-left: auto; margin-right: auto; }
+  .post-category {
+    display: inline-block;
+    background: var(--red);
+    color: var(--white);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.75rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.75rem;
+  }
+  .post-meta { color: var(--gray-200); font-size: 0.9rem; }
+  .meta-sep { margin: 0 0.5rem; opacity: 0.5; }
+  .post-content {
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem;
+  }
+  .post-content :global(h2) { margin-top: 2.5rem; margin-bottom: 0.75rem; }
+  .post-content :global(h3) { margin-top: 1.5rem; margin-bottom: 0.5rem; }
+  .post-content :global(p) { margin-bottom: 1rem; font-size: 1.05rem; line-height: 1.75; }
+  .post-content :global(ul), .post-content :global(ol) { padding-left: 1.5rem; margin-bottom: 1.5rem; }
+  .post-content :global(li) { margin-bottom: 0.5rem; font-size: 1.05rem; line-height: 1.6; list-style: disc; }
+  .post-content :global(ol li) { list-style: decimal; }
+  .post-content :global(strong) { color: var(--navy); }
+  .post-cta {
+    background: var(--gray-50);
+    border: 2px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 2rem;
+    text-align: center;
+    margin-top: 3rem;
+  }
+  .post-cta h2 { margin-top: 0; margin-bottom: 0.5rem; font-size: 1.3rem; }
+  .post-cta p { color: var(--gray-600); margin-bottom: 1rem; }
+  .post-cta-phone { display: block; margin-top: 0.75rem; font-size: 0.9rem; }
+  .post-cta-phone a { color: var(--red); font-weight: 600; }
+</style>

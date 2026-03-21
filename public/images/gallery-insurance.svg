@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect fill="#F0F4F8" width="600" height="400"/>
+  <!-- Clipboard -->
+  <rect x="180" y="50" width="240" height="320" fill="white" rx="8" stroke="#1B2A4A" stroke-width="2"/>
+  <rect x="260" y="35" width="80" height="30" fill="#1B2A4A" rx="4"/>
+  <!-- Checklist items -->
+  <rect x="210" y="100" width="20" height="20" fill="#4CAF50" rx="3"/>
+  <polyline points="215,110 220,118 228,104" stroke="white" stroke-width="2.5" fill="none"/>
+  <rect x="245" y="105" width="140" height="8" fill="#E0E0E0" rx="2"/>
+  <rect x="210" y="140" width="20" height="20" fill="#4CAF50" rx="3"/>
+  <polyline points="215,150 220,158 228,144" stroke="white" stroke-width="2.5" fill="none"/>
+  <rect x="245" y="145" width="120" height="8" fill="#E0E0E0" rx="2"/>
+  <rect x="210" y="180" width="20" height="20" fill="#4CAF50" rx="3"/>
+  <polyline points="215,190 220,198 228,184" stroke="white" stroke-width="2.5" fill="none"/>
+  <rect x="245" y="185" width="150" height="8" fill="#E0E0E0" rx="2"/>
+  <rect x="210" y="220" width="20" height="20" fill="#D4A843" rx="3"/>
+  <rect x="245" y="225" width="130" height="8" fill="#E0E0E0" rx="2"/>
+  <rect x="210" y="260" width="20" height="20" rx="3" fill="none" stroke="#CCC" stroke-width="2"/>
+  <rect x="245" y="265" width="110" height="8" fill="#E0E0E0" rx="2"/>
+  <!-- Dollar sign -->
+  <circle cx="500" cy="200" r="60" fill="#D4A843" opacity="0.2"/>
+  <text x="500" y="220" text-anchor="middle" font-size="60" font-weight="bold" fill="#D4A843" font-family="serif">$</text>
+  <!-- Shield -->
+  <path d="M80,160 L80,220 Q80,280 120,300 Q160,280 160,220 L160,160 Z" fill="#1B2A4A" opacity="0.9"/>
+  <path d="M95,180 L95,220 Q95,265 120,280 Q145,265 145,220 L145,180 Z" fill="#C41E3A"/>
+  <polyline points="105,220 115,232 135,208" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+</svg>

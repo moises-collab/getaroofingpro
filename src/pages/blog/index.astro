@@ -1,0 +1,104 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const title = 'Roofing Blog | Storm Damage Tips, Insurance Advice & Midwest Weather | Best Roofing Pros';
+const description = 'Expert roofing tips, storm damage advice, insurance claim guidance, and Midwest weather updates from Best Roofing Pros LLC. Stay informed and protect your home.';
+
+const posts = [
+  {
+    slug: 'how-to-spot-hail-damage-on-your-roof',
+    title: 'How to Spot Hail Damage on Your Roof: A Midwest Homeowner\'s Guide',
+    description: 'Learn to identify the telltale signs of hail damage on shingles, gutters, and vents before leaks develop.',
+    date: '2026-03-10',
+    category: 'Storm Damage'
+  },
+  {
+    slug: 'filing-roof-insurance-claim-step-by-step',
+    title: 'Filing a Roof Insurance Claim: Step-by-Step Guide for 2026',
+    description: 'A complete walkthrough of the roof insurance claim process — from initial inspection to final payment.',
+    date: '2026-02-24',
+    category: 'Insurance Tips'
+  },
+  {
+    slug: 'midwest-storm-season-2026-roof-preparation',
+    title: 'Midwest Storm Season 2026: How to Prepare Your Roof',
+    description: 'Spring storms are coming. Here\'s how to prepare your roof for hail, wind, and severe weather across MN, IL, MO, KS, WI, IA, and NE.',
+    date: '2026-02-10',
+    category: 'Seasonal Tips'
+  }
+];
+---
+
+<BaseLayout title={title} description={description}>
+  <section class="page-header">
+    <div class="container">
+      <h1>Roofing Blog</h1>
+      <p>Expert advice on storm damage, insurance claims, and protecting your Midwest home.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="blog-grid">
+        {posts.map((post) => (
+          <a href={`/blog/${post.slug}`} class="blog-card">
+            <span class="blog-tag">{post.category}</span>
+            <h2>{post.title}</h2>
+            <p>{post.description}</p>
+            <div class="blog-meta">
+              <time datetime={post.date}>{new Date(post.date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</time>
+              <span class="read-more">Read article &rarr;</span>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .page-header {
+    background: var(--navy);
+    color: var(--white);
+    padding: 3rem 1.5rem;
+    text-align: center;
+  }
+  .page-header h1 { color: var(--white); margin-bottom: 0.5rem; }
+  .page-header p { color: var(--gray-200); font-size: 1.15rem; }
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+  }
+  .blog-card {
+    display: block;
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 2rem;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .blog-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); color: var(--navy); }
+  .blog-tag {
+    display: inline-block;
+    background: var(--navy);
+    color: var(--white);
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 0.15rem 0.6rem;
+    border-radius: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 0.75rem;
+  }
+  .blog-card h2 { font-size: 1.2rem; margin-bottom: 0.5rem; line-height: 1.3; }
+  .blog-card p { color: var(--gray-600); font-size: 0.95rem; line-height: 1.5; margin-bottom: 1rem; }
+  .blog-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.85rem;
+    color: var(--gray-600);
+  }
+  .read-more { color: var(--red); font-weight: 600; }
+</style>

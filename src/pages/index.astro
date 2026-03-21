@@ -6,8 +6,17 @@ const description = 'Best Roofing Pros LLC provides expert roof replacement, sto
 ---
 
 <BaseLayout title={title} description={description}>
-  <!-- Hero Section with Background -->
+  <!-- Hero Section with Background Image -->
   <section class="hero">
+    <img
+      src="/images/hero-roof.svg"
+      alt="Professional residential roof replacement by Best Roofing Pros in the Midwest"
+      class="hero-bg"
+      width="1200"
+      height="600"
+      loading="eager"
+      fetchpriority="high"
+    />
     <div class="hero-overlay">
       <div class="container hero-content">
         <h1>Midwest's Trusted Storm Damage Roofing Experts</h1>
@@ -148,20 +157,20 @@ const description = 'Best Roofing Pros LLC provides expert roof replacement, sto
 <style>
   /* Hero */
   .hero {
-    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
     min-height: 600px;
     display: flex;
     align-items: center;
     position: relative;
     overflow: hidden;
+    background: var(--navy-dark);
   }
-  .hero::before {
-    content: '';
+  .hero-bg {
     position: absolute;
     inset: 0;
-    background:
-      radial-gradient(circle at 20% 80%, rgba(196, 30, 58, 0.15) 0%, transparent 50%),
-      radial-gradient(circle at 80% 20%, rgba(212, 168, 67, 0.1) 0%, transparent 50%);
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.3;
   }
   .hero-overlay { width: 100%; position: relative; z-index: 1; }
   .hero-content { padding: 5rem 0; text-align: center; max-width: 800px; margin: 0 auto; }

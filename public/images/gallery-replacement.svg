@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4FC3F7"/>
+      <stop offset="100%" stop-color="#B3E5FC"/>
+    </linearGradient>
+  </defs>
+  <rect fill="url(#sky2)" width="600" height="400"/>
+  <!-- New clean roof -->
+  <polygon points="50,220 300,60 550,220" fill="#C41E3A"/>
+  <!-- Shingle lines -->
+  <line x1="100" y1="200" x2="500" y2="200" stroke="#A01830" stroke-width="1"/>
+  <line x1="130" y1="180" x2="470" y2="180" stroke="#A01830" stroke-width="1"/>
+  <line x1="155" y1="160" x2="445" y2="160" stroke="#A01830" stroke-width="1"/>
+  <line x1="180" y1="140" x2="420" y2="140" stroke="#A01830" stroke-width="1"/>
+  <line x1="205" y1="120" x2="395" y2="120" stroke="#A01830" stroke-width="1"/>
+  <line x1="230" y1="100" x2="370" y2="100" stroke="#A01830" stroke-width="1"/>
+  <rect x="130" y="220" width="340" height="160" fill="#F5F0E8"/>
+  <rect x="240" y="280" width="80" height="100" fill="#D4A843"/>
+  <rect x="160" y="260" width="60" height="70" fill="#1B2A4A" rx="2"/>
+  <rect x="380" y="260" width="60" height="70" fill="#1B2A4A" rx="2"/>
+  <!-- Sun -->
+  <circle cx="520" cy="60" r="40" fill="#FFD54F"/>
+  <!-- Checkmark badge -->
+  <circle cx="80" cy="60" r="30" fill="#4CAF50"/>
+  <polyline points="65,60 75,72 95,48" stroke="white" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="0" y="380" width="600" height="20" fill="#4CAF50"/>
+</svg>

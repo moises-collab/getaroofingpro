@@ -8,47 +8,65 @@ const projects = [
   {
     title: "Complete Roof Replacement — Minneapolis, MN",
     description: "Full tear-off and replacement with GAF Timberline HDZ architectural shingles after severe hail damage. Insurance claim fully covered. Project completed in 2 days.",
-    category: "Roof Replacement"
+    category: "Roof Replacement",
+    image: "/images/gallery-replacement.svg",
+    alt: "Completed residential roof replacement with new architectural shingles in Minneapolis, Minnesota"
   },
   {
     title: "Storm Damage Repair — Wichita, KS",
     description: "Emergency response after an EF-1 tornado damaged a residential neighborhood. Replaced 30 squares of roofing, repaired fascia and soffit damage, and installed new ridge vents.",
-    category: "Storm Damage"
+    category: "Storm Damage",
+    image: "/images/gallery-storm-repair.svg",
+    alt: "Storm damage roof repair in progress on a residential home in Wichita, Kansas"
   },
   {
     title: "Insurance Claim Recovery — St. Louis, MO",
     description: "Homeowner initially denied by insurance. We supplemented the claim with detailed damage documentation, got it approved, and completed a full roof replacement at minimal out-of-pocket cost.",
-    category: "Insurance Claim"
+    category: "Insurance Claim",
+    image: "/images/gallery-insurance.svg",
+    alt: "Insurance claim documentation and roof damage assessment for St. Louis, Missouri homeowner"
   },
   {
     title: "Metal Roof Installation — Madison, WI",
     description: "Standing seam metal roof installation on a lakefront property. Chosen for its 50-year lifespan and Class 4 hail resistance. Custom color-matched to the home exterior.",
-    category: "Metal Roofing"
+    category: "Metal Roofing",
+    image: "/images/gallery-replacement.svg",
+    alt: "Standing seam metal roof installation on a lakefront home in Madison, Wisconsin"
   },
   {
     title: "Hail Damage Restoration — Des Moines, IA",
     description: "Entire neighborhood hit by golf ball-sized hail. We handled roof replacements for 12 homes on the same block, coordinating with multiple insurance adjusters simultaneously.",
-    category: "Storm Damage"
+    category: "Storm Damage",
+    image: "/images/gallery-storm-repair.svg",
+    alt: "Hail damage restoration project showing roof repair work in Des Moines, Iowa neighborhood"
   },
   {
     title: "Gutter System Upgrade — Omaha, NE",
     description: "Installed 6-inch seamless aluminum gutters with leaf guard protection after existing gutters failed during heavy rainfall. Includes new downspout routing to prevent foundation issues.",
-    category: "Gutters"
+    category: "Gutters",
+    image: "/images/gallery-replacement.svg",
+    alt: "New seamless aluminum gutter system installed on a residential home in Omaha, Nebraska"
   },
   {
     title: "Emergency Tarping — Rockford, IL",
     description: "24-hour emergency response after a severe thunderstorm ripped shingles off a two-story home. Installed emergency tarping within 4 hours and completed permanent repairs within the week.",
-    category: "Emergency Repair"
+    category: "Emergency Repair",
+    image: "/images/gallery-storm-repair.svg",
+    alt: "Emergency roof tarping after severe thunderstorm damage on a home in Rockford, Illinois"
   },
   {
     title: "Full Roof & Gutter Package — Overland Park, KS",
     description: "Complete roof replacement with Owens Corning Duration shingles plus full seamless gutter system. Insurance covered both. Homeowner upgraded to designer colors at minimal additional cost.",
-    category: "Roof Replacement"
+    category: "Roof Replacement",
+    image: "/images/gallery-replacement.svg",
+    alt: "Complete roof and gutter replacement with Owens Corning shingles in Overland Park, Kansas"
   },
   {
     title: "Flat Roof Repair — Springfield, MO",
     description: "TPO membrane repair on a residential addition with persistent leaking issues. Identified and fixed improper flashing at the wall-to-roof transition. Leak-free since completion.",
-    category: "Flat Roof"
+    category: "Flat Roof",
+    image: "/images/gallery-insurance.svg",
+    alt: "TPO flat roof membrane repair on a residential addition in Springfield, Missouri"
   }
 ];
 ---
@@ -67,10 +85,14 @@ const projects = [
       <div class="gallery-grid">
         {projects.map((project) => (
           <div class="gallery-card">
-            <div class="gallery-placeholder" aria-label={`Photo of ${project.title}`}>
-              <span class="placeholder-icon">&#128247;</span>
-              <span class="placeholder-text">Project Photo</span>
-            </div>
+            <img
+              src={project.image}
+              alt={project.alt}
+              width="600"
+              height="400"
+              loading="lazy"
+              class="gallery-image"
+            />
             <div class="gallery-info">
               <span class="gallery-tag">{project.category}</span>
               <h3>{project.title}</h3>
@@ -110,18 +132,12 @@ const projects = [
     transition: box-shadow 0.2s, transform 0.2s;
   }
   .gallery-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-2px); }
-  .gallery-placeholder {
-    background: linear-gradient(135deg, var(--gray-100) 0%, var(--gray-200) 100%);
+  .gallery-image {
+    width: 100%;
     height: 200px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem;
-    color: var(--gray-600);
+    object-fit: cover;
+    background: var(--gray-100);
   }
-  .placeholder-icon { font-size: 2.5rem; }
-  .placeholder-text { font-size: 0.85rem; font-weight: 500; }
   .gallery-info { padding: 1.5rem; }
   .gallery-tag {
     display: inline-block;
